@@ -1,4 +1,4 @@
-class Event
+abstract class Event
 {
     private string _eventTitle;
     private string _description;
@@ -21,8 +21,8 @@ class Event
     {
         return 
         $"""
-        {_eventTitle}
-        description: {_description}
+        Title: {_eventTitle}
+        Description: {_description}
         Date: {_date.ToString("MMM dd, yyyy")}
         Time: {_time.ToShortTimeString()}
         Address: {_address}
@@ -33,4 +33,11 @@ class Event
     {
         return $"Event Type: {_eventType}, Title: {_eventTitle}, Date: {_date.ToString("MMM dd, yyyy")}";
     }
+
+    protected string getEventType()
+    {
+        return _eventType;
+    }
+
+    public abstract string GenerateFullDetails();
 }
