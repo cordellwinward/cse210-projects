@@ -1,7 +1,7 @@
 class Order
 {
-    Customer _customer;
-    List<Product> _products;
+    private Customer _customer;
+    private List<Product> _products;
 
     public Order(Customer customer, List<Product> products)
     {
