@@ -1,6 +1,6 @@
 class RunningActivity : BaseActivity
 {
-    double _distance;
+    private double _distance;
 
     public RunningActivity(DateOnly date, double activityLenMin, double distance)
     : base(date, activityLenMin, "Running")

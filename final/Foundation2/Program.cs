@@ -7,7 +7,7 @@ class Program
         Address address = new Address("123 state st", "Rexburg", "ID", "USA");
 
         Customer customer1 = new Customer("Jake Smith", address);
-        Customer customer2 = new Customer("Emma Rigby", "16-16 7th ave", "Vancouver", "British Columbia", "Canada");
+        Customer customer2 = new Customer("Emma Rigby", "16-16 7th Ave", "Vancouver", "British Columbia", "Canada");
         
         List<Product> order1Products = [
             new Product("Shirt", 5234, 14.99m, 3),

@@ -13,7 +13,7 @@ class Program
                     new TimeOnly(18, 00),  new Address("1221 17th ST", "Idaho Falls", "ID"), "emmajames@example.com"),
             new OutdoorEvent("Christmas Party", "A big outdoor Christmas Party", 
                     new DateOnly(2026, 12, 19), new TimeOnly(18, 00), new Address("14 Center Plaza", "Salt Lake City", "UT"),
-                    "The Weather is expected to be 22 degrees and snowing.")
+                    "The weather is expected to be 22 degrees and snowing.")
         ];
 
         foreach (Event e in events)
