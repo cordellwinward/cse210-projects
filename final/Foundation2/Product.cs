@@ -40,4 +40,9 @@ class Product
     {
         return _name;
     }
+
+    public int GetQuantity()
+    {
+        return _quantity;
+    }
 }
