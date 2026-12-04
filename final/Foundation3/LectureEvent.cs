@@ -3,7 +3,7 @@ class LectureEvent : Event
         private string _speaker;
         private int _capacity;
     public LectureEvent(string eventTitle, string description, DateOnly date, 
-                TimeOnly time, string address, string speaker, int capacity) 
+                TimeOnly time, Address address, string speaker, int capacity) 
                 : base(eventTitle, description, date, time, address, "Lecture")
     {
         _speaker = speaker;

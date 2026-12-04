@@ -4,10 +4,10 @@ abstract class Event
     private string _description;
     private DateOnly _date;
     private TimeOnly _time;
-    private string _address;
+    private Address _address;
     private string _eventType;
 
-    public Event(string eventTitle, string description, DateOnly date, TimeOnly time, string address, string eventType)
+    public Event(string eventTitle, string description, DateOnly date, TimeOnly time, Address address, string eventType)
     {
         _eventTitle = eventTitle;
         _description = description;
@@ -25,7 +25,7 @@ abstract class Event
         Description: {_description}
         Date: {_date.ToString("MMM dd, yyyy")}
         Time: {_time.ToShortTimeString()}
-        Address: {_address}
+        Address: {_address.FormatAddress()}
         """;
     }
 
